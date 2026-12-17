@@ -54,9 +54,6 @@ body {
   gap: 10px;
 }
 
-.sidebar .up {
-}
-
 .main {
   background-color: #e2e8f0;
   display: grid;
