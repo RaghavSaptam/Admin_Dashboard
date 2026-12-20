@@ -51,9 +51,34 @@ body {
   background-color: #1992d4;
   color: white;
   display: grid;
-  gap: 10px;
-  grid-template-columns: 30px 1fr;
-  /* grid-template-rows: 1fr 1fr 1fr; */
+  gap: 50px;
+  padding: 20px;
+  grid-auto-rows: min-content;
+}
+
+.sidebar .brand{
+  display: grid;
+  gap: 15px;
+  grid-template-columns: 40px 1fr;
+  align-items: center;
+}
+
+.sidebar a{
+  text-decoration: none;
+  color: white;
+}
+
+.sidebar .nav,
+.sidebar .misc{
+  display: grid;
+  gap: 15px;
+}
+
+.nav-item,
+.misc-items{
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  align-items: center;
 }
 
 .main {
